@@ -1,0 +1,13 @@
+# Only app/, data/ and requirements.txt are needed in the server image
+.git
+.env
+.env.*
+.venv
+__pycache__/
+*.pyc
+chroma/
+web/
+samples/
+.vscode/
+*.md
+!data/*.md
